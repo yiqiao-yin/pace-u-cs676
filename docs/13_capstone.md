@@ -412,15 +412,9 @@ To submit your project, follow these steps:
    - How to run/reproduce your work
    - Results and conclusions
 
-3. **Submit via wyn360search.com**:
-   - Navigate to [wyn360search.com](https://wyn360search.com)
-   - Log in to your account
-   - Go to the REPO page
-   - Click the 'ADD REPOSITORY' button
-   - Enter your GitHub repository URL
-   - Complete the submission
+3. **Submit the repository URL through the course form**: the same form you use every week, linked from [DEADLINES.md](https://github.com/yiqiao-yin/pace-u-cs676/blob/main/DEADLINES.md#submitting). Use the one repository you have been using all semester and give the same URL you always give. There is nothing else to upload.
 
-Once you have added your repository through the website, the instructors will be able to review your work and provide feedback.
+Once the form has your repository URL, I can open your work and give you feedback.
 
 ### Deliverable
 [Go back to TOC](#table-of-contents)
@@ -462,7 +456,7 @@ Your deliverable will vary based on your chosen project, but should generally in
   - A complete GitHub repository with all project files
   - Comprehensive documentation and README
   - Working code, trained models, or completed research paper (depending on your project type)
-  - Submission through the wyn360search.com website as described above
+  - The repository URL submitted through the course form as described above
   - A brief reflection on what you learned and any challenges you encountered
 
 **Note**: Submit early enough to get feedback. Work that arrives after the last session cannot be reviewed before grades are due.
